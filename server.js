@@ -121,8 +121,8 @@ const sortUsers = () => {
 };
 
 // ─── DB Models ───
-const UserModel = require('./models/DrcUser');
-const StateModel = require('./models/DrcState');
+const UserModel = require('./models/drcuser');
+const StateModel = require('./models/drcstate');
 
 const loadUsersFromDB = async () => {
   try {
